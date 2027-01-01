@@ -36,10 +36,12 @@ Na Vercel, abra **Logs**: o motivo aparece lá.
 
 ## Opção Netlify (no lugar dos passos 3 e 4)
 1. Faça o passo 1 incluindo a pasta `netlify` e o arquivo `netlify.toml`.
-2. Em neon.com, crie um projeto gratuito → **Connect** → copie a *connection string*.
-3. Em netlify.com: **Add new project → Import an existing project → GitHub** → escolha o repositório.
-4. Crie as variáveis `DATABASE_URL`, `GEMINI_API_KEY`, `APP_SENHA` e `METRICOOL_TOKEN`.
-5. **Deploy**. Se mudar uma variável, faça um novo deploy.
+2. Em netlify.com: **Add new project → Import an existing project → GitHub** → escolha o repositório.
+3. Crie as variáveis `GEMINI_API_KEY`, `APP_SENHA` e `METRICOOL_TOKEN`.
+4. **Deploy**. Se mudar uma variável, faça um novo deploy.
+
+O banco de dados é o do próprio Netlify: não precisa de Neon nem de `DATABASE_URL`. Ele e a tabela são criados no deploy.
+Os deploys de teste usam uma cópia do banco, então o que você anotar neles não aparece no site principal.
 
 Não use o "arrastar a pasta" do Netlify: publique pelo GitHub, para as funções do servidor funcionarem.
 Os erros aparecem em **Logs → Functions**.
