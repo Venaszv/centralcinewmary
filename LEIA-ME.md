@@ -30,7 +30,7 @@ A tabela é criada sozinha. Não precisa escrever SQL.
 ## Se der erro
 Na Vercel, abra **Logs**: o motivo aparece lá.
 
-- **Buscas na web** (pauta, em alta, notícias, criadoras): no Gemini 3 precisam de faturamento ativado no AI Studio.
+- **Buscas na web:** usam o Tavily. Crie a chave grátis (sem cartão) em app.tavily.com e adicione `TAVILY_API_KEY` nas variáveis.
 - **Limite do Gemini:** troque `GEMINI_MODEL` por `gemini-3.1-flash-lite` e faça Redeploy.
 - Depois de mudar qualquer variável, sempre faça **Redeploy**.
 
